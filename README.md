@@ -2,143 +2,103 @@
 
 # Kunal Katara
 
-### Full Stack Engineer | TypeScript | Fintech & Dashboard UI
+### Software Engineer | Backend & Full-Stack Development | TypeScript & Node.js
 
-Software Engineer building fast, reliable, and polished product experiences across web, mobile, dashboards, and API-driven platforms.
+Building backend services, fintech integrations, and full-stack applications.
 
-[![Profile views](https://komarev.com/ghpvc/?username=kunalkatara12&label=Profile%20views&color=0e75b6&style=flat)](https://github.com/kunalkatara12)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Kunal%20Katara-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kunal-katara-9809391b3)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Knight%201874-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/kunalkatara888/)
-[![Email](https://img.shields.io/badge/Email-kunalkatara888%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:kunalkatara888@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-kunalkatara12-181717?style=flat&logo=github&logoColor=white)](https://github.com/kunalkatara12)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Knight-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/kunalkatara888/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:kunalkatara888@gmail.com)
 
 </div>
 
----
+## About Me
 
-## About
+I'm a Software Engineer at **InCred Money**, working with **TypeScript, Node.js, NestJS, React, MongoDB, and PostgreSQL**.
 
-I am a Software Engineer with **1.8+ years of experience** building responsive, high-performance interfaces using **React.js, Next.js, React Native, TypeScript, Material UI, Tailwind CSS, and modern dashboard systems**.
+My experience includes financial-platform integrations, API performance optimization, role-based workflows, application security, and production debugging. I work directly with clients and partners to turn business requirements into working features.
 
-My work sits close to product impact: fintech journeys, admin panels, role-based workflows, healthcare dashboards, booking systems, API integrations, and production debugging. I also have a strong DSA foundation with **400+ problems solved** and a **LeetCode Knight rating of 1874**.
-
-## What I Work With
-
-| Area      | Tools and Technologies                                                                            |
-| --------- | ------------------------------------------------------------------------------------------------- |
-| Frontend  | React.js, Next.js, TypeScript, JavaScript ES6+, HTML5, CSS3, Material UI, Tailwind CSS, shadcn/ui |
-| Mobile    | React Native                                                                                      |
-| Backend   | Node.js, Express.js, NestJS, REST APIs, GraphQL                                                   |
-| Databases | PostgreSQL, MongoDB, MySQL, Prisma                                                                |
-| Tools     | Git, GitHub Actions, Jenkins, Jira, AWS, Netlify, Postman                                         |
-| CS        | Data Structures, Algorithms, OOP, DBMS, OS, Computer Networks                                     |
+I also build open-source developer tools, including a **type-safe FFmpeg SDK for Node.js**.
 
 ## Professional Experience
 
-### SWE 1 | InCred Money
+### Software Engineer I · InCred Money
 
-**Pune, India | Nov 2025 - Present**
+**Nov 2025 – Present · Pune, India**
 
-- Building B2B fintech platform features with clean UI flows, API-driven product experiences, and production reliability.
-- Engineered partner-facing product listing APIs and visibility controls for dynamic sequencing and business-specific rendering.
-- Refactored user profile architecture into a single source of truth, reducing data inconsistency across integrated services.
-- Debugged high-priority production issues across frontend and backend flows to improve stability and user experience.
+- Reduced listing API latency by **up to 93%**, from **1,019 ms to 74 ms**, through MongoDB compound indexing and aggregation pipeline redesign.
+- Led dependency security remediation across **12+ production repositories**, reducing vulnerability findings from **400 to 21** and eliminating **all 17 critical findings**.
+- Designed and refactored APIs across **seven investment products**, implementing multi-step approvals, reviewer assignment, and role-based access control for three operations roles.
+- Led the separation of a standalone investment platform from the core platform, establishing **four services** spanning NestJS APIs, microservices, and Next.js applications, with Docker, feature flags, and SSO.
+- Built bulk transaction-processing workflows integrated with an external financial platform, alongside portfolio management, search, and restricted-group access.
+- Collaborated with clients and partners on requirements and delivery, and resolved production issues across APIs and services.
 
-**Tech:** React.js, Next.js, TypeScript, Node.js, REST APIs, PostgreSQL, Git
+### Software Development Engineer · DD Pharmaceuticals Pvt. Ltd.
 
-### Software Development Engineer | DD Pharmaceuticals Pvt. Ltd.
+**May 2024 – Sep 2025 · Gurugram, India**
 
-**Gurugram, India | Sep 2024 - Sep 2025**
-
-- Built responsive admin and employee dashboards with role-based access, reusable React/Next.js components, dynamic tables, filters, and data visualizations.
-- Delivered a healthcare booking platform with user, dresser, and admin portals, converting product requirements into production-ready workflows.
-- Developed 20+ modular frontend components and 25+ REST APIs, improving reusability, maintainability, and delivery speed.
-- Implemented dashboard summaries, target vs achievement views, expense and incentive sheets, and chart-based reporting for operations and management teams.
-- Collaborated on sprint planning, code reviews, feature estimation, and reliable deployments with GitHub Actions and AWS.
-
-**Tech:** React.js, Next.js, React Native, TypeScript, NestJS, PostgreSQL, AWS, Tailwind CSS, Material UI
-
-### Software Developer Trainee | DD Pharmaceuticals Pvt. Ltd.
-
-**Gurugram, India | May 2024 - Sep 2024**
-
-- Delivered Employee Management Portal modules for dashboards, role-based access, attendance, service requests, product lists, and performance tracking.
-- Automated 10+ workflows across order management, inventory, sales tracking, and HR operations, reducing manual intervention by 40%.
-- Improved mobile responsiveness and UI/UX consistency across internal tools using reusable components and modern frontend practices.
-
-**Tech:** React.js, Node.js, Express.js, PostgreSQL, Prisma, shadcn/ui, Tailwind CSS
+- Delivered a healthcare booking application with user, healthcare-provider, and admin portals, achieving pilot readiness ahead of schedule.
+- Developed **25+ REST APIs** and **20+ reusable frontend components** for role-specific dashboards and responsive interfaces.
+- Built employee management modules serving **50+ employees** and **10+ performance dashboards**.
+- Automated inventory, sales, and HR processes, reducing manual intervention by **40%**.
+- Integrated GitHub Actions and AWS CI/CD pipelines, with automated unit and integration tests to support reliable deployments.
 
 ## Featured Projects
 
-| Project                                                                     | Description                                                                                                | Stack                                        |
-| --------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- | -------------------------------------------- |
-| [Gemini GPT](https://gemini-gpt.netlify.app/)                               | Full-stack AI web app with authentication, AI API integration, TypeScript, and scalable MERN architecture. | React, TypeScript, Node.js, MongoDB, AI APIs |
-| [SortAlgo Visualizer](https://kunalkatara12.github.io/SortAlgo-Visualizer/) | Interactive sorting algorithm visualizer that demonstrates step-by-step algorithm behavior.                | JavaScript, HTML, CSS                        |
-| [DSA Questions](https://github.com/kunalkatara12/DSA-Questions)             | Curated C++ solutions across arrays, graphs, DP, trees, linked lists, strings, and more.                   | C++17                                        |
+### FFmpeg Node SDK
 
-## Tech Stack
+A type-safe multimedia SDK for Node.js, published as an open-source npm package.
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,express,nestjs,postgres,mongodb,mysql,prisma,html,css,tailwind,materialui,redux,git,github,aws,linux,cpp,c,python" alt="Tech stack" />
-</p>
+- Supports video compression, trimming, resizing, audio extraction, and metadata inspection.
+- Uses installed or configured **FFmpeg and FFprobe** binaries.
+- Provides asynchronous execution, real-time progress reporting, and cancellation.
+- Keeps command generation separate from process execution and has **no runtime npm dependencies**.
 
-## Coding Profiles
+**Stack:** TypeScript, Node.js, FFmpeg, FFprobe, Vitest
 
-<p align="left">
-  <a href="https://leetcode.com/kunalkatara888/">
-    <img src="https://leetcard.jacoblin.cool/kunalkatara888?theme=dark&font=Saira%20Semi%20Condensed" alt="Kunal Katara LeetCode stats" />
-  </a>
-</p>
+### [Gemini GPT](https://gemini-gpt.netlify.app/)
 
-<p align="left">
-  <a href="https://leetcode.com/kunalkatara888/">
-    <img src="https://leetcode-badge-showcase.vercel.app/api?username=kunalkatara888&theme=dark" alt="Kunal Katara LeetCode badges" height="300" />
-  </a>
-</p>
+Full-stack AI application with authentication and AI API integration.
 
-## GitHub Streak
+**Stack:** React, TypeScript, Node.js, MongoDB, AI APIs
 
-<p align="left">
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=kunalkatara12&theme=tokyonight&hide_border=true" alt="Kunal Katara GitHub streak stats" />
-  </a>
-</p>
+### [SortAlgo Visualizer](https://kunalkatara12.github.io/SortAlgo-Visualizer/)
 
-## Achievements
+Interactive sorting visualizer demonstrating algorithm execution step by step.
 
-- LeetCode Knight with a contest rating of **1874**.
-- Solved **400+ DSA problems** across LeetCode, GFG, and other platforms.
-- CodeChef Starter 48: **Rank 52**.
-- GFG Weekly Contest 149: **Rank 61**.
-- GSSoC 2022: **Rank 307**.
+**Stack:** JavaScript, HTML, CSS
+
+## Technical Skills
+
+| Area | Technologies |
+| --- | --- |
+| Languages | TypeScript, JavaScript, C++, C, Python, Java |
+| Backend | Node.js, NestJS, Express.js, REST APIs, GraphQL |
+| Frontend | React, Next.js, React Native, Tailwind CSS |
+| Databases & Caching | MongoDB, PostgreSQL, MySQL, Redis |
+| Data Access | Prisma |
+| Infrastructure & Delivery | AWS, Docker, GitHub Actions, Jenkins, Git |
+| Observability | Kibana, Grafana |
+| Media Processing | FFmpeg, FFprobe |
+| Engineering | API Design, System Design, Test Automation, Code Reviews, Debugging |
+
+## Competitive Programming & Open Source
+
+- **LeetCode Knight** — achieved a contest rating of **1874**.
+- Solved **400+ data structures and algorithms problems**.
+- **Rank 52** — CodeChef Starter 48.
+- **Rank 61** — GFG Weekly Contest 149.
+- **Rank 307** — GirlScript Summer of Code 2022.
+
+[LeetCode](https://leetcode.com/kunalkatara888/) · [CodeChef](https://www.codechef.com/users/kunalkatara12) · [DSA Solutions](https://github.com/kunalkatara12/DSA-Questions)
 
 ## Education
 
-**B.Tech in Computer Science and Engineering**  
+**Bachelor of Technology · Computer Science and Engineering**  
 Shri Mata Vaishno Devi University, Katra, India  
-**GPA:** 7.55 | **Nov 2020 - Jun 2024**
+Nov 2020 – Jun 2024 · **GPA: 7.55**
 
 ## Connect
 
-<p align="left">
-  <a href="mailto:kunalkatara888@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/kunal-katara-9809391b3" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/kunalkatara12" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://dev.to/kunalkatara12" target="_blank">
-    <img src="https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="Dev.to" />
-  </a>
-  <a href="https://twitter.com/kunalkatara4" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-  </a>
-  <a href="https://www.codechef.com/users/kunalkatara12" target="_blank">
-    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" />
-  </a>
-  <a href="https://leetcode.com/kunalkatara888/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
-  </a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/kunal-katara-9809391b3) · [Email](mailto:kunalkatara888@gmail.com) · [Dev.to](https://dev.to/kunalkatara12)
