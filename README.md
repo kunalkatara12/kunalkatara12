@@ -46,7 +46,7 @@ I also build open-source developer tools, including a **type-safe FFmpeg SDK for
 
 ## Featured Projects
 
-### FFmpeg Node SDK
+### [FFmpeg Node SDK](https://www.npmjs.com/package/ffmpeg-node-sdk)
 
 A type-safe multimedia SDK for Node.js, published as an open-source npm package.
 
